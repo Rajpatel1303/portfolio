@@ -145,7 +145,7 @@ export const siteProfile = {
       {
         title: "Backend & Data",
         items:
-          "NestJS, Node.js, FastAPI, PostgreSQL + pgvector, Drizzle ORM, Redis, BullMQ, REST APIs",
+          "PHP, Laravel, NestJS, Node.js, FastAPI, MySQL, PostgreSQL + pgvector, MongoDB, SQLite, Redis, Drizzle ORM, BullMQ, REST APIs",
       },
       {
         title: "Maps & Infrastructure",
@@ -169,8 +169,14 @@ export const siteProfile = {
       "React",
       "TypeScript",
       "Tailwind CSS",
+      "PHP",
+      "Laravel",
       "NestJS",
+      "MySQL",
       "PostgreSQL + pgvector",
+      "MongoDB",
+      "Redis",
+      "SQLite",
       "PostGIS",
       "React Native",
       "Motion / GSAP / Lenis",
