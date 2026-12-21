@@ -1,0 +1,175 @@
+export const siteProfile = {
+  name: "Raj",
+  fullName: "Raj Gogari",
+  wordmark: "Raj",
+  avatar: "/images/raj-editorial.jpg",
+  role: "Creative Developer",
+  availability: "Available for new projects",
+  year: "2026",
+  email: "rajgogari1303@gmail.com",
+  location: "India · Remote worldwide",
+  metaDescription:
+    "Creative developer crafting web applications, AI products, directories, and mobile apps people actually use.",
+  hero: {
+    eyebrow: "PORTFOLIO / INDEX OF PRODUCTS BUILT",
+    subEyebrow: "CREATIVE DEVELOPER —",
+    headline: "I build products people actually use.",
+    bio: "Full-stack product engineer turning raw ideas into fast, tactile web apps, AI tools, and mobile products with obsessive attention to craft.",
+    metrics: [
+      { value: "06", label: "Live products" },
+      { value: "5,000+", label: "LandAP downloads · 4.8 ★" },
+    ],
+  },
+  about: {
+    label: "(About)",
+    lead: "I'm Raj, a Creative Developer who lives in the gap between an idea and a product people can actually use.",
+    italicParagraph:
+      "Most products fail not because the technology is weak, but because the experience feels unfinished. I care equally about database queries, interface rhythm, and the micro-details that make software feel alive.",
+    bodyParagraph:
+      "From zero-to-one MVPs and high-traffic SEO directories to React Native apps on Google Play, I design, engineer, and ship complete products end to end.",
+    pillars: [
+      {
+        code: "A",
+        title: "Web applications & SaaS",
+        description:
+          "Fast, full-stack Next.js and TypeScript products built with clean architecture, real-time state, and resilient APIs.",
+      },
+      {
+        code: "B",
+        title: "Directories & AI platforms",
+        description:
+          "Searchable datasets, programmatic SEO directories, and practical AI workflows backed by structured evaluation.",
+      },
+      {
+        code: "C",
+        title: "Mobile apps in React Native",
+        description:
+          "Store-ready iOS and Android applications engineered with native gestures, smooth animations, and offline resilience.",
+      },
+    ],
+  },
+  process: [
+    {
+      num: "01",
+      title: "Understand",
+      description:
+        "Map the core user problem, cut unnecessary scope, and define what a genuinely useful v1 looks like.",
+    },
+    {
+      num: "02",
+      title: "Shape",
+      description:
+        "Design the information architecture, bespoke visual language, and interactive flows directly in code and prototypes.",
+    },
+    {
+      num: "03",
+      title: "Build",
+      description:
+        "Engineer the frontend, backend, and deployment pipeline with fast load times, crisp motion, and measurable reliability.",
+    },
+  ],
+  socials: [
+    { label: "GitHub", href: "https://github.com/Rajpatel1303", active: true },
+    { label: "Startup Team", href: "https://versatilearm.com/team", active: true },
+    { label: "LinkedIn", href: "https://linkedin.com", active: true },
+    { label: "Instagram · soon", href: "#", active: false },
+  ],
+  resume: {
+    subtitle: "Creative Developer · Full-Stack Web & React Native Engineer",
+    educationLine: "BCA · SMIT Bhuj (2022 — 2025)",
+    summary:
+      "Full-Stack Engineer & Creative Developer building legal-tech infrastructure, AI recruitment platforms, hyperlocal commerce systems, and React Native mobile apps.",
+    metrics: [
+      { value: "06", label: "Live shipped products", accent: false },
+      { value: "5,000+", label: "LandAP downloads · 4.8 ★", accent: true },
+      { value: "5.0 ★", label: "15 client reviews", accent: false },
+      { value: "BCA '25", label: "SMIT Bhuj", accent: false },
+    ],
+    links: [
+      {
+        label: "Portfolio",
+        display: "portfolio.kashyap24404.workers.dev",
+        href: "https://portfolio.kashyap24404.workers.dev/",
+      },
+      {
+        label: "Startup Team",
+        display: "versatilearm.com/team",
+        href: "https://versatilearm.com/team",
+      },
+      {
+        label: "GitHub",
+        display: "github.com/Rajpatel1303",
+        href: "https://github.com/Rajpatel1303",
+      },
+      {
+        label: "Email",
+        display: "rajgogari1303@gmail.com",
+        href: "mailto:rajgogari1303@gmail.com",
+      },
+    ],
+    experience: [
+      {
+        period: "2025 — Present",
+        role: "Full-Stack Engineer (Technical Core)",
+        subtitle: "Product & Engineering · Legal Process Automation & Live Databases",
+        company: "Versatile Arm Group · OwnMyLand",
+        highlights: [
+          "Specializing in reliable legal process automation portals, AES-256 document encryption vaults, and live PostgreSQL/PostGIS databases.",
+          "Engineered core portals for OwnMyLand (fractional land co-ownership) and the Versatile Arm Group infrastructure ecosystem.",
+          "Built high-throughput admin, audit, and verification workflows across Next.js, TypeScript, and Node/NestJS services.",
+        ],
+      },
+      {
+        period: "2024 — Present",
+        role: "Full-Stack & Product Engineer",
+        subtitle: "AI Recruitment, Hyperlocal Commerce & Mobile Applications",
+        company: "SwipeHired · Talent LocalIQ · Independent Studio",
+        highlights: [
+          "Owned Next.js 15 Admin Console (moderation, payment ledger, DPDP PII masking, and reports) in the SwipeHired microservices monorepo.",
+          "Built Talent LocalIQ (hyperlocal agri-commerce, Bolo Mitra Voice AI crop doctor, 15km PostGIS live stock, 4-digit handover OTPs).",
+          "Shipped LandAP (5,000+ Google Play downloads, 4.8★) and Hirly AI end to end.",
+        ],
+      },
+    ],
+    skillGroups: [
+      {
+        title: "Frontend & Mobile",
+        items:
+          "Next.js 15, React, TypeScript, Tailwind CSS, React Native, Flutter, Motion, GSAP, Lenis",
+      },
+      {
+        title: "Backend & Data",
+        items:
+          "NestJS, Node.js, FastAPI, PostgreSQL + pgvector, Drizzle ORM, Redis, BullMQ, REST APIs",
+      },
+      {
+        title: "Maps & Infrastructure",
+        items:
+          "PostGIS, Three.js / WebGL, Docker, Nginx, Cloudflare Workers, MinIO (S3), GitHub Actions",
+      },
+      {
+        title: "Core Strengths",
+        items:
+          "Zero-to-one MVP execution, AI vector matching, DPDP PII compliance, responsive editorial UI",
+      },
+    ],
+    education: {
+      degree: "Bachelor of Computer Applications (BCA)",
+      school: "SMIT Bhuj",
+      period: "2022 — 2025",
+      details: "Full-Stack Systems · Database Architecture · Software Engineering",
+    },
+    skills: [
+      "Next.js 15",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "NestJS",
+      "PostgreSQL + pgvector",
+      "PostGIS",
+      "React Native",
+      "Motion / GSAP / Lenis",
+      "Cloudflare Workers",
+    ],
+  },
+};
