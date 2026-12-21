@@ -17,18 +17,32 @@ export function ContactSection() {
   const [email, setEmail] = useState("");
   const [topic, setTopic] = useState("Web platform");
   const [brief, setBrief] = useState("");
-  const [errors, setErrors] = useState<{ name?: boolean; email?: boolean; brief?: boolean }>({});
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [errors, setErrors] = useState<{
+    name?: string;
+    email?: string;
+    brief?: string;
+  }>({});
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+    "idle"
+  );
+  const [serverError, setServerError] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const nextErrors = {
-      name: name.trim().length < 2,
-      email: !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()),
-      brief: brief.trim().length < 10,
-    };
-    setErrors(nextErrors);
+    setServerError("");
 
+    const nextErrors: { name?: string; email?: string; brief?: string } = {};
+    if (name.trim().length < 2) {
+      nextErrors.name = "Please enter your name (at least 2 characters).";
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      nextErrors.email = "Please enter a valid email address.";
+    }
+    if (brief.trim().length < 10) {
+      nextErrors.brief = "Please share at least 10 characters about your project.";
+    }
+
+    setErrors(nextErrors);
     if (nextErrors.name || nextErrors.email || nextErrors.brief) return;
 
     setStatus("sending");
@@ -38,13 +52,25 @@ export function ContactSection() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, topic, brief }),
       });
-      if (!res.ok) throw new Error("Failed");
+      const data = (await res.json().catch(() => ({}))) as {
+        ok?: boolean;
+        error?: string;
+      };
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Could not send right now.");
+      }
       setStatus("sent");
       setName("");
       setEmail("");
       setBrief("");
-    } catch {
+      setErrors({});
+    } catch (err) {
       setStatus("error");
+      setServerError(
+        err instanceof Error
+          ? err.message
+          : `Could not send right now. Please email ${siteProfile.email} directly.`
+      );
     }
   };
 
@@ -147,11 +173,19 @@ export function ContactSection() {
                 id="contact-name"
                 type="text"
                 value={name}
-                onChange={(e) => setName(e.target.value)}
+                onChange={(e) => {
+                  setName(e.target.value);
+                  if (errors.name) setErrors((prev) => ({ ...prev, name: undefined }));
+                }}
                 aria-invalid={Boolean(errors.name)}
                 placeholder="Ada Lovelace"
                 className="mt-2 w-full border-0 border-b border-black/30 bg-transparent pb-3 text-base outline-none transition-colors placeholder:text-[#121210]/35 focus:border-[#ff4a1c] aria-[invalid=true]:border-red-600"
               />
+              {errors.name && (
+                <p className="mt-1.5 text-xs font-medium text-red-700">
+                  {errors.name}
+                </p>
+              )}
             </div>
 
             <div>
@@ -165,11 +199,19 @@ export function ContactSection() {
                 id="contact-email"
                 type="email"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  if (errors.email) setErrors((prev) => ({ ...prev, email: undefined }));
+                }}
                 aria-invalid={Boolean(errors.email)}
                 placeholder="you@company.com"
                 className="mt-2 w-full border-0 border-b border-black/30 bg-transparent pb-3 text-base outline-none transition-colors placeholder:text-[#121210]/35 focus:border-[#ff4a1c] aria-[invalid=true]:border-red-600"
               />
+              {errors.email && (
+                <p className="mt-1.5 text-xs font-medium text-red-700">
+                  {errors.email}
+                </p>
+              )}
             </div>
 
             <div>
@@ -209,11 +251,19 @@ export function ContactSection() {
                 id="contact-brief"
                 rows={4}
                 value={brief}
-                onChange={(e) => setBrief(e.target.value)}
+                onChange={(e) => {
+                  setBrief(e.target.value);
+                  if (errors.brief) setErrors((prev) => ({ ...prev, brief: undefined }));
+                }}
                 aria-invalid={Boolean(errors.brief)}
                 placeholder="Scope, timeline, links, or the problem you want solved..."
                 className="mt-2 w-full resize-none border-0 border-b border-black/30 bg-transparent pb-3 text-base outline-none transition-colors placeholder:text-[#121210]/35 focus:border-[#ff4a1c] aria-[invalid=true]:border-red-600"
               />
+              {errors.brief && (
+                <p className="mt-1.5 text-xs font-medium text-red-700">
+                  {errors.brief}
+                </p>
+              )}
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-4">
@@ -233,8 +283,8 @@ export function ContactSection() {
                 </span>
               )}
               {status === "error" && (
-                <span className="text-xs font-medium text-red-700">
-                  Could not send right now. Please email directly.
+                <span className="max-w-xs text-xs font-medium text-red-700">
+                  {serverError}
                 </span>
               )}
             </div>
