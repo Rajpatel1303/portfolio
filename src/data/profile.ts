@@ -71,7 +71,7 @@ export const siteProfile = {
   socials: [
     { label: "GitHub", href: "https://github.com/Rajpatel1303", active: true },
     { label: "Startup Team", href: "https://versatilearm.com/team", active: true },
-    { label: "LinkedIn", href: "https://linkedin.com", active: true },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/raj-gogari", active: true },
     { label: "Instagram · soon", href: "#", active: false },
   ],
   resume: {
@@ -100,6 +100,11 @@ export const siteProfile = {
         label: "GitHub",
         display: "github.com/Rajpatel1303",
         href: "https://github.com/Rajpatel1303",
+      },
+      {
+        label: "LinkedIn",
+        display: "linkedin.com/in/raj-gogari",
+        href: "https://www.linkedin.com/in/raj-gogari",
       },
       {
         label: "Email",
