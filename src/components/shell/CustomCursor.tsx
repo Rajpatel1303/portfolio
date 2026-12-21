@@ -79,7 +79,7 @@ export function CustomCursor() {
     <div
       ref={ringRef}
       aria-hidden="true"
-      className={`pointer-events-none fixed left-0 top-0 z-[210] -translate-x-1/2 -translate-y-1/2 transition-opacity duration-150 ${
+      className={`pointer-events-none fixed left-0 top-0 z-[210] -translate-x-1/2 -translate-y-1/2 transition-opacity duration-150 print:hidden ${
         active && !isTextField ? "opacity-100" : "opacity-0"
       }`}
     >

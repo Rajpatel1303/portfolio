@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { siteProfile } from "@/data/profile";
 import { projects } from "@/data/projects";
 
@@ -12,11 +13,18 @@ const STATUS_STAGES = [
 ];
 
 export function Preloader() {
+  const pathname = usePathname();
+  const isResumeRoute = pathname?.startsWith("/resume");
   const [progress, setProgress] = useState(0);
   const [exiting, setExiting] = useState(false);
   const [done, setDone] = useState(false);
 
   useEffect(() => {
+    if (isResumeRoute) {
+      document.documentElement.classList.add("pre-done");
+      return;
+    }
+
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
@@ -51,9 +59,9 @@ export function Preloader() {
 
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
-  }, []);
+  }, [isResumeRoute]);
 
-  if (done) return null;
+  if (done || isResumeRoute) return null;
 
   const stageIndex = Math.min(
     STATUS_STAGES.length - 1,
@@ -65,7 +73,7 @@ export function Preloader() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[200] flex flex-col justify-between overflow-hidden bg-[#121210] p-6 text-[#ece7db] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:p-10 ${
+      className={`fixed inset-0 z-[200] flex flex-col justify-between overflow-hidden bg-[#121210] p-6 text-[#ece7db] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:p-10 print:hidden ${
         exiting ? "-translate-y-full" : "translate-y-0"
       }`}
     >

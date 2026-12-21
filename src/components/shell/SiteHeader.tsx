@@ -35,7 +35,7 @@ export function SiteHeader() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-[120] flex items-center justify-between px-5 py-4 text-white mix-blend-difference sm:px-8 sm:py-5">
+      <header className="fixed inset-x-0 top-0 z-[120] flex items-center justify-between px-5 py-4 text-white mix-blend-difference sm:px-8 sm:py-5 print:hidden">
         <Link
           href="/#top"
           onClick={() => setOpen(false)}

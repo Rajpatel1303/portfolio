@@ -160,3 +160,13 @@ body {
     animation: none !important;
   }
 }
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+  }
+  .grain::before {
+    display: none !important;
+  }
+}

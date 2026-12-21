@@ -7,8 +7,19 @@ export function ResumePrintButton() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get("print") === "1") {
-      const timer = setTimeout(() => window.print(), 350);
-      return () => clearTimeout(timer);
+      let cancelled = false;
+      const runPrint = async () => {
+        await document.fonts?.ready;
+        if (!cancelled) {
+          setTimeout(() => {
+            if (!cancelled) window.print();
+          }, 200);
+        }
+      };
+      runPrint();
+      return () => {
+        cancelled = true;
+      };
     }
   }, []);
 
