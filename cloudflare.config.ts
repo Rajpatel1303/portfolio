@@ -1,6 +1,7 @@
 import { bindings, defineConfig, defineWorker } from "cf/config";
 
 export default defineConfig({
+  accountId: "cdcbd1e7380de8b6702cbcbef719699c",
   worker: defineWorker({
     name: "portfolio",
     entrypoint: "vinext/server/fetch-handler",
