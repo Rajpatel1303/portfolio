@@ -88,8 +88,8 @@ export const siteProfile = {
     links: [
       {
         label: "Portfolio",
-        display: "portfolio.kashyap24404.workers.dev",
-        href: "https://portfolio.kashyap24404.workers.dev/",
+        display: "portfolio.rajgogari.workers.dev",
+        href: "https://portfolio.rajgogari.workers.dev/",
       },
       {
         label: "Startup Team",

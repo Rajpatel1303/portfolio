@@ -29,8 +29,31 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: `${siteProfile.name} — ${siteProfile.role}`,
+  metadataBase: new URL("https://portfolio.rajgogari.workers.dev"),
+  title: `${siteProfile.fullName} — ${siteProfile.role}`,
   description: siteProfile.metaDescription,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: `${siteProfile.fullName} — ${siteProfile.role}`,
+    description: siteProfile.metaDescription,
+    url: "https://portfolio.rajgogari.workers.dev",
+    siteName: `${siteProfile.fullName} Portfolio`,
+    images: [
+      {
+        url: "/images/raj-editorial.jpg",
+        alt: siteProfile.fullName,
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteProfile.fullName} — ${siteProfile.role}`,
+    description: siteProfile.metaDescription,
+    images: ["/images/raj-editorial.jpg"],
+  },
 };
 
 export const viewport: Viewport = {
