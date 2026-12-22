@@ -134,12 +134,39 @@ export default function ResumePage() {
           </div>
         </section>
 
-        {/* 5. Shipped Products */}
+        {/* 5. Shipped Products & PHP / Laravel Systems */}
         <section className="mt-6 border-t border-black/10 pt-5 print:mt-4 print:pt-3.5">
           <h2 className="mono break-after-avoid text-[10.5px] font-semibold tracking-widest text-[#ff4a1c]">
-            Shipped Products ({projects.length} Live)
+            Shipped Products &amp; PHP / Laravel Systems ({projects.length + siteProfile.resume.phpProjects.length})
           </h2>
           <div className="mt-3 grid gap-3.5 sm:grid-cols-2 print:mt-2 print:gap-2.5">
+            {siteProfile.resume.phpProjects.map((p) => (
+              <div
+                key={p.title}
+                className="break-inside-avoid rounded-xl border border-[#ff4a1c]/30 bg-[#ece7db]/20 p-3.5 print:p-2.5"
+              >
+                <div className="flex items-baseline justify-between gap-2">
+                  <h3 className="text-[13.5px] font-semibold print:text-[12.5px]">
+                    {p.title}
+                  </h3>
+                  <span className="mono shrink-0 text-[9.5px] text-black/50">
+                    {p.tag}
+                  </span>
+                </div>
+                <p className="mt-1 text-[12px] leading-relaxed text-black/75 print:mt-0.5 print:text-[11px] print:leading-snug">
+                  {p.summary}
+                </p>
+                <p className="mt-1.5 text-[11px] text-black/60 print:mt-1 print:text-[10px]">
+                  <strong className="font-medium text-black/75">
+                    Key features:{" "}
+                  </strong>
+                  {p.highlights}
+                </p>
+                <p className="mono mt-1 text-[9.5px] text-[#ff4a1c] print:mt-0.5">
+                  {p.stack}
+                </p>
+              </div>
+            ))}
             {projects.map((p) => (
               <div
                 key={p.slug}

@@ -136,26 +136,48 @@ export const siteProfile = {
         ],
       },
     ],
+    phpProjects: [
+      {
+        title: "EXIM Document & Compliance Automation Platform",
+        tag: "Laravel 11/12 · PHP 8.3+",
+        summary:
+          "B2B import/export platform managing each shipment from a single master record to auto-generate Commercial Invoices, Packing Lists, Certificates of Origin, Bill of Lading drafts, and Letter of Credit checklists without re-entering data.",
+        highlights:
+          "Master shipment workflow · JSONB compliance rules · Async PDF & signed R2 downloads",
+        stack:
+          "PHP 8.3+ · Laravel 11/12 · PostgreSQL · Redis · Laravel Horizon · Inertia.js · React (TS) · Cloudflare R2 · Pest PHP",
+      },
+      {
+        title: "Property Listing & Management Portal",
+        tag: "PHP · MySQL · BCA Project",
+        summary:
+          "College capstone web application built with core PHP and MySQL for listing, searching, and managing residential and commercial properties with role-based admin controls.",
+        highlights:
+          "Relational MySQL schema · AJAX search & filters · Responsive property & inquiry management",
+        stack:
+          "PHP · MySQL · HTML5 · CSS3 · JavaScript · jQuery · AJAX · REST APIs",
+      },
+    ],
     skillGroups: [
       {
-        title: "Frontend & Mobile",
+        title: "Frontend & UI/UX",
         items:
-          "Next.js 15, React, TypeScript, Tailwind CSS, React Native, Flutter, Motion, GSAP, Lenis",
+          "Next.js 15, React, TypeScript, HTML5, CSS3, JavaScript, jQuery, AJAX, Tailwind CSS, React Native, Flutter",
       },
       {
-        title: "Backend & Data",
+        title: "Backend & Databases",
         items:
-          "PHP, Laravel, NestJS, Node.js, FastAPI, MySQL, PostgreSQL + pgvector, MongoDB, SQLite, Redis, Drizzle ORM, BullMQ, REST APIs",
+          "PHP (8.3+), Laravel (11/12), Python, FastAPI, NestJS, Node.js, MySQL, PostgreSQL (pgvector/PostGIS), MS SQL Server, MongoDB, Redis, SQLite",
       },
       {
-        title: "Maps & Infrastructure",
+        title: "APIs, Queues & Infrastructure",
         items:
-          "PostGIS, Three.js / WebGL, Docker, Nginx, Cloudflare Workers, MinIO (S3), GitHub Actions",
+          "RESTful APIs, JSON, Laravel Horizon, BullMQ, Docker, Nginx, Cloudflare Workers/R2, MinIO (S3), Git / GitHub",
       },
       {
-        title: "Core Strengths",
+        title: "Engineering & AI Practices",
         items:
-          "Zero-to-one MVP execution, AI vector matching, DPDP PII compliance, responsive editorial UI",
+          "Query & index optimization, stored procedures/views, Pest PHP, AI-assisted coding, refactoring, test generation & security validation",
       },
     ],
     education: {
