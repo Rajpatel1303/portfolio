@@ -162,9 +162,16 @@ body {
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
   html,
   body {
     background: #ffffff !important;
+  }
+  body {
+    padding: 12mm 14mm !important;
   }
   .grain::before {
     display: none !important;
