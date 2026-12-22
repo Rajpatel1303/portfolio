@@ -114,7 +114,7 @@ export const siteProfile = {
     ],
     experience: [
       {
-        period: "2025 — Present",
+        period: "Jan 2025 — Oct 2026",
         role: "Full-Stack Engineer (Technical Core)",
         subtitle: "Product & Engineering · Legal Process Automation & Live Databases",
         company: "Versatile Arm Group · OwnMyLand",
