@@ -3,18 +3,18 @@ export const siteProfile = {
   fullName: "Raj Gogari",
   wordmark: "Raj",
   avatar: "/images/raj-editorial.jpg",
-  role: "Creative Developer",
+  role: "Full-Stack & Backend Engineer",
   availability: "Available for new projects",
   year: "2026",
   email: "rajgogari1303@gmail.com",
   location: "India · Remote worldwide",
   metaDescription:
-    "Creative developer crafting web applications, AI products, directories, and mobile apps people actually use.",
+    "Full-Stack & Backend Engineer building REST APIs, relational database architectures, PHP/Laravel and FastAPI systems, and fast web & mobile products.",
   hero: {
-    eyebrow: "PORTFOLIO / INDEX OF PRODUCTS BUILT",
-    subEyebrow: "CREATIVE DEVELOPER —",
+    eyebrow: "PORTFOLIO / BACKEND & FULL-STACK SYSTEMS",
+    subEyebrow: "FULL-STACK & BACKEND ENGINEER —",
     headline: "I build products people actually use.",
-    bio: "Full-stack product engineer turning raw ideas into fast, tactile web apps, AI tools, and mobile products with obsessive attention to craft.",
+    bio: "Full-stack systems engineer designing resilient REST APIs, normalized SQL schemas, async job queues, and tactile web & mobile products.",
     metrics: [
       { value: "08", label: "Products built" },
       { value: "5,000+", label: "LandAP downloads · 4.8 ★" },
@@ -22,29 +22,29 @@ export const siteProfile = {
   },
   about: {
     label: "(About)",
-    lead: "I'm Raj, a Creative Developer who lives in the gap between an idea and a product people can actually use.",
+    lead: "I'm Raj, a Full-Stack & Backend Engineer who builds the database, API, and queue architecture behind products people actually use.",
     italicParagraph:
-      "Most products fail not because the technology is weak, but because the experience feels unfinished. I care equally about database queries, interface rhythm, and the micro-details that make software feel alive.",
+      "Great interfaces only feel fast when the backend underneath is solid. I care deeply about query plans, relational integrity, async workers, and clean API contracts.",
     bodyParagraph:
-      "From zero-to-one MVPs and high-traffic SEO directories to React Native apps on Google Play, I design, engineer, and ship complete products end to end.",
+      "From PHP/Laravel ERPs and FastAPI microservices to PostgreSQL/MySQL optimization and Cloudflare Workers, I architect and ship complete production systems end to end.",
     pillars: [
       {
         code: "A",
-        title: "Web applications & SaaS",
+        title: "Backend APIs & Queues",
         description:
-          "Fast, full-stack Next.js and TypeScript products built with clean architecture, real-time state, and resilient APIs.",
+          "PHP 8.3+/Laravel, Python/FastAPI, and Node.js REST APIs with RBAC auth, strict validation, Redis caching, and async worker queues.",
       },
       {
         code: "B",
-        title: "Directories & AI platforms",
+        title: "Databases & Search Systems",
         description:
-          "Searchable datasets, programmatic SEO directories, and practical AI workflows backed by structured evaluation.",
+          "MySQL, PostgreSQL (JSONB & pgvector), and MS SQL Server schemas with composite indexing, query tuning, and stored procedures.",
       },
       {
         code: "C",
-        title: "Mobile apps in React Native",
+        title: "Full-Stack Web & Mobile",
         description:
-          "Store-ready iOS and Android applications engineered with native gestures, smooth animations, and offline resilience.",
+          "Next.js, TypeScript, Inertia/React, and React Native applications backed by Cloudflare Workers, R2 storage, and automated pipelines.",
       },
     ],
   },
@@ -75,10 +75,10 @@ export const siteProfile = {
     { label: "Instagram · soon", href: "#", active: false },
   ],
   resume: {
-    subtitle: "Creative Developer · Full-Stack Web & React Native Engineer",
+    subtitle: "Full-Stack & Backend Engineer",
     educationLine: "BCA · SMIT Bhuj (2022 — 2025)",
     summary:
-      "Full-Stack Engineer & Creative Developer building legal-tech infrastructure, AI recruitment platforms, hyperlocal commerce systems, and React Native mobile apps.",
+      "Full-Stack & Backend Engineer building PHP/Laravel and FastAPI web systems, normalized MySQL/PostgreSQL databases, Redis job queues, and React / React Native interfaces.",
     metrics: [
       { value: "08", label: "Shipped products", accent: false },
       { value: "5,000+", label: "LandAP downloads · 4.8 ★", accent: true },

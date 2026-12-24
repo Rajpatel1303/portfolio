@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { capabilities, toolkitItems } from "@/data/capabilities";
+import { capabilities, toolkitGroups, toolkitItems } from "@/data/capabilities";
 import { projects } from "@/data/projects";
 
 export function CapabilitiesSection() {
@@ -153,6 +153,28 @@ export function CapabilitiesSection() {
             </span>
           ))}
         </div>
+      </div>
+
+      {/* Grouped Engineering Stack Matrix */}
+      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {toolkitGroups.map((group) => (
+          <div
+            key={group.layer}
+            className="rounded-2xl border border-white/10 bg-white/[0.03] p-5"
+          >
+            <p className="mono text-[11px] text-[#ff4a1c]">{group.layer}</p>
+            <div className="mt-3 flex flex-wrap gap-1.5">
+              {group.items.map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-white/80"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );

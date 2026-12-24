@@ -44,21 +44,45 @@ export const capabilities: CapabilityItem[] = [
 ];
 
 export const toolkitItems = [
-  "Next.js",
-  "React",
-  "TypeScript",
-  "Tailwind CSS",
-  "PHP",
-  "Laravel",
-  "NestJS",
+  "PHP 8.3+",
+  "Laravel 11/12",
+  "Python",
   "FastAPI",
   "MySQL",
   "PostgreSQL + pgvector",
-  "MongoDB",
+  "MS SQL Server",
   "Redis",
-  "SQLite",
-  "Flutter",
+  "Next.js",
+  "TypeScript",
+  "React",
   "React Native",
-  "Three.js / WebGL",
+  "NestJS",
+  "SQLite",
+  "MongoDB",
   "Cloudflare Workers",
+  "Tailwind CSS",
+];
+
+export interface ToolkitGroup {
+  layer: string;
+  items: string[];
+}
+
+export const toolkitGroups: ToolkitGroup[] = [
+  {
+    layer: "01 · Backend & APIs",
+    items: ["PHP 8.3+", "Laravel 11/12", "Python", "FastAPI", "Node.js / NestJS", "REST APIs"],
+  },
+  {
+    layer: "02 · Databases & Cache",
+    items: ["MySQL", "PostgreSQL + pgvector", "MS SQL Server", "Redis", "SQLite", "MongoDB"],
+  },
+  {
+    layer: "03 · Frontend & Mobile",
+    items: ["Next.js", "TypeScript", "React", "React Native", "HTML5 / CSS3 / jQuery", "Tailwind CSS"],
+  },
+  {
+    layer: "04 · Infra & Testing",
+    items: ["Cloudflare Workers & R2", "Laravel Horizon", "Pest PHP", "Git / GitHub", "Docker", "Resend"],
+  },
 ];

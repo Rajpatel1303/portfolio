@@ -58,6 +58,11 @@ export interface ProjectItem {
     problem: string;
     approach: string;
     outcome: string;
+    architecture?: {
+      apiLayer: string;
+      dataLayer: string;
+      infraLayer: string;
+    };
     stack: string[];
     metrics: { label: string; value: string }[];
   };
@@ -467,6 +472,14 @@ export const projects: ProjectItem[] = [
         { label: "Queue failures", value: "0" },
         { label: "Data re-entry", value: "Eliminated" },
       ],
+      architecture: {
+        apiLayer:
+          "Laravel 12 FormRequests, policy-guarded REST endpoints, and Inertia.js typed props for zero-drift validation.",
+        dataLayer:
+          "PostgreSQL 16 with strict foreign keys across shipments/line-items and GIN-indexed JSONB compliance rules.",
+        infraLayer:
+          "Redis + Laravel Horizon async PDF workers (Browsershot/DomPDF), signed Cloudflare R2 URLs, and Pest PHP suites.",
+      },
     },
   },
   {
@@ -523,6 +536,14 @@ export const projects: ProjectItem[] = [
         { label: "Search mode", value: "AJAX" },
         { label: "Academic", value: "BCA Capstone" },
       ],
+      architecture: {
+        apiLayer:
+          "Core PHP endpoints with prepared PDO statements, server-side input sanitization, and JSON AJAX responses.",
+        dataLayer:
+          "Normalized MySQL InnoDB schema (users, properties, inquiries) with composite (city, type, status, price) indexes.",
+        infraLayer:
+          "Session-based RBAC admin moderation queue, image upload validation, and responsive HTML5/CSS3/jQuery UI.",
+      },
     },
   },
 ];

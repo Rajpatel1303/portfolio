@@ -6,16 +6,16 @@ import { ArrowDown, ArrowUpRight, Check } from "lucide-react";
 import { siteProfile } from "@/data/profile";
 
 const PROJECT_TYPES = [
-  "Web platform",
-  "SaaS / AI product",
-  "Mobile app",
-  "Something else",
+  "Backend / API System",
+  "ERP / Internal Portal",
+  "Full-Stack SaaS",
+  "Mobile App",
 ];
 
 export function ContactSection() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [topic, setTopic] = useState("Web platform");
+  const [topic, setTopic] = useState("Backend / API System");
   const [brief, setBrief] = useState("");
   const [errors, setErrors] = useState<{
     name?: string;

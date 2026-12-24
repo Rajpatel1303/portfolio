@@ -130,6 +130,51 @@ async function CaseStudyContent({
             ))}
           </div>
 
+          {project.caseStudy.architecture && (
+            <div
+              className="mt-14 rounded-3xl border p-6 sm:p-8"
+              style={{
+                borderColor: theme.border,
+                backgroundColor: theme.surface,
+              }}
+            >
+              <p className="mono text-xs" style={{ color: theme.accent }}>
+                Systems &amp; Backend Architecture
+              </p>
+              <div className="mt-6 grid gap-6 md:grid-cols-3">
+                {[
+                  {
+                    label: "API & Application Layer",
+                    body: project.caseStudy.architecture.apiLayer,
+                  },
+                  {
+                    label: "Database & Indexing",
+                    body: project.caseStudy.architecture.dataLayer,
+                  },
+                  {
+                    label: "Queues, Storage & Testing",
+                    body: project.caseStudy.architecture.infraLayer,
+                  },
+                ].map((layer) => (
+                  <div key={layer.label}>
+                    <h3
+                      className="font-mono text-xs font-medium"
+                      style={{ color: theme.text }}
+                    >
+                      {layer.label}
+                    </h3>
+                    <p
+                      className="mt-2 text-sm leading-relaxed"
+                      style={{ color: theme.muted }}
+                    >
+                      {layer.body}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Tech Stack & Live Link */}
           <div
             className="mt-16 flex flex-wrap items-center justify-between gap-6 border-t pt-8"

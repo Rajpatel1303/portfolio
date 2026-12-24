@@ -70,7 +70,7 @@ export default function ResumePage() {
             Summary
           </h2>
           <p className="mt-2 text-[14px] leading-relaxed text-black/80 print:mt-1 print:text-[12.5px] print:leading-snug">
-            Full-Stack Engineer &amp; Creative Developer with{" "}
+            Full-Stack &amp; Backend Engineer with{" "}
             <strong className="font-semibold text-[#121210]">
               {String(projects.length)} live production products
             </strong>{" "}

@@ -5,6 +5,7 @@ import { FlagshipWorkSection } from "@/components/sections/FlagshipWorkSection";
 import { SelectedWorkSection } from "@/components/sections/SelectedWorkSection";
 import { IndexSection } from "@/components/sections/IndexSection";
 import { CapabilitiesSection } from "@/components/sections/CapabilitiesSection";
+import { BackendArchitectureSection } from "@/components/sections/BackendArchitectureSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ReviewsSection } from "@/components/sections/ReviewsSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -22,6 +23,7 @@ export default function HomePage() {
       <SelectedWorkSection projects={moreProjects} />
       <IndexSection />
       <CapabilitiesSection />
+      <BackendArchitectureSection />
       <ProcessSection />
       <ReviewsSection />
       <ContactSection />
