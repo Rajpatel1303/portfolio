@@ -11,14 +11,14 @@ export const capabilities: CapabilityItem[] = [
     title: "Directories & search",
     description:
       "Programmatic SEO architectures, faceted filtering, and fast full-text datasets engineered for discovery.",
-    projectSlugs: ["ownmyland", "versatile-arm", "localiq"],
+    projectSlugs: ["ownmyland", "versatile-arm", "localiq", "property-portal"],
   },
   {
     num: "02",
     title: "Maps & location",
     description:
       "Geospatial queries, interactive 3D/vector maps, and city-by-city routing built for real-world navigation.",
-    projectSlugs: ["landap", "ownmyland", "versatile-arm", "localiq"],
+    projectSlugs: ["landap", "ownmyland", "versatile-arm", "localiq", "property-portal"],
   },
   {
     num: "03",
@@ -32,7 +32,7 @@ export const capabilities: CapabilityItem[] = [
     title: "SaaS dashboards",
     description:
       "Clean, responsive workspaces with real-time pipelines, role permissions, and zero-clutter data tables.",
-    projectSlugs: ["hirly-ai", "ownmyland", "versatile-arm", "swipehired", "localiq"],
+    projectSlugs: ["hirly-ai", "ownmyland", "versatile-arm", "swipehired", "localiq", "exim-platform"],
   },
   {
     num: "05",

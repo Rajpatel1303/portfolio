@@ -124,7 +124,9 @@ export function ProjectVisual({ project }: { project: ProjectItem }) {
               <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
             </div>
             <span className="mono text-[10px]" style={{ color: theme.muted }}>
-              {project.liveUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+              {project.liveUrl
+                ? project.liveUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")
+                : `${project.slug}.app`}
             </span>
             <span className="w-8" />
           </div>
@@ -196,14 +198,16 @@ export function ProjectVisual({ project }: { project: ProjectItem }) {
                 />
               )}
               <span className="mono text-[10px]" style={{ color: theme.muted }}>
-                ownmyland.co
+                {project.liveUrl
+                  ? project.liveUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")
+                  : project.shortTag}
               </span>
             </div>
             <span
               className="rounded-full px-2.5 py-0.5 font-mono text-[10px] font-medium"
               style={{ backgroundColor: theme.accent, color: theme.accentText }}
             >
-              Live Platform
+              {project.liveUrl ? "Live Platform" : project.liveLabel}
             </span>
           </div>
 

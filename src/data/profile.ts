@@ -16,7 +16,7 @@ export const siteProfile = {
     headline: "I build products people actually use.",
     bio: "Full-stack product engineer turning raw ideas into fast, tactile web apps, AI tools, and mobile products with obsessive attention to craft.",
     metrics: [
-      { value: "06", label: "Live products" },
+      { value: "08", label: "Products built" },
       { value: "5,000+", label: "LandAP downloads · 4.8 ★" },
     ],
   },
@@ -80,7 +80,7 @@ export const siteProfile = {
     summary:
       "Full-Stack Engineer & Creative Developer building legal-tech infrastructure, AI recruitment platforms, hyperlocal commerce systems, and React Native mobile apps.",
     metrics: [
-      { value: "06", label: "Live shipped products", accent: false },
+      { value: "08", label: "Shipped products", accent: false },
       { value: "5,000+", label: "LandAP downloads · 4.8 ★", accent: true },
       { value: "5.0 ★", label: "15 client reviews", accent: false },
       { value: "BCA '25", label: "SMIT Bhuj", accent: false },
@@ -138,6 +138,7 @@ export const siteProfile = {
     ],
     phpProjects: [
       {
+        slug: "exim-platform",
         title: "EXIM Document & Compliance Automation Platform",
         tag: "Laravel 11/12 · PHP 8.3+",
         summary:
@@ -148,6 +149,7 @@ export const siteProfile = {
           "PHP 8.3+ · Laravel 11/12 · PostgreSQL · Redis · Laravel Horizon · Inertia.js · React (TS) · Cloudflare R2 · Pest PHP",
       },
       {
+        slug: "property-portal",
         title: "Property Listing & Management Portal",
         tag: "PHP · MySQL · BCA Project",
         summary:

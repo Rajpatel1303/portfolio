@@ -413,4 +413,116 @@ export const projects: ProjectItem[] = [
       ],
     },
   },
+  {
+    num: "07",
+    slug: "exim-platform",
+    title: "EXIMFlow",
+    shortTag: "Laravel 11/12 · PHP 8.3+",
+    category: "EXIM Document & Compliance Automation Platform",
+    year: "2026",
+    tagline: "One master shipment record. Five trade documents automated.",
+    summary:
+      "A B2B web platform built with PHP/Laravel that lets import/export businesses manage a shipment from one master record and automatically generate Commercial Invoices, Packing Lists, Certificates of Origin, Bill of Lading drafts, and Letter of Credit checklists without re-entering data.",
+    liveUrl: "",
+    liveLabel: "Laravel App",
+    layout: "split-browser",
+    theme: {
+      bg: "#0B192C",
+      text: "#F8FAFC",
+      muted: "#94A3B8",
+      accent: "#38BDF8",
+      accentText: "#0B192C",
+      border: "rgba(56, 189, 248, 0.2)",
+      surface: "#122640",
+    },
+    media: {
+      desktop: "/projects/exim-platform/desktop.jpg",
+    },
+    highlights: [
+      "Single master shipment record (zero duplicate entry)",
+      "Auto-generated Invoices, Packing Lists, COO, BL & LC",
+      "PostgreSQL JSONB compliance rules & strict FKs",
+      "Redis + Laravel Horizon async PDF & R2 signed URLs",
+    ],
+    pills: ["Laravel 11/12", "PostgreSQL JSONB", "Laravel Horizon", "Inertia + React"],
+    caseStudy: {
+      problem:
+        "Import/export teams re-enter the same container, HS code, and consignee data across 5+ trade documents, leading to costly customs holds and Letter of Credit discrepancies.",
+      approach:
+        "Engineered a Laravel 11/12 (PHP 8.3+) + Inertia.js/React TypeScript platform backed by PostgreSQL JSONB rule definitions, Redis + Laravel Horizon queues for Browsershot/DomPDF generation, Cloudflare R2 signed URLs, and Pest PHP tests.",
+      outcome:
+        "Eliminates manual re-entry across Commercial Invoices, Packing Lists, Certificates of Origin, Bill of Lading drafts, and LC checklists from a single verified record.",
+      stack: [
+        "PHP 8.3+",
+        "Laravel 11/12",
+        "PostgreSQL",
+        "Redis",
+        "Laravel Horizon",
+        "Inertia.js + React",
+        "Cloudflare R2",
+        "Pest PHP",
+      ],
+      metrics: [
+        { label: "Documents automated", value: "5 types" },
+        { label: "Queue failures", value: "0" },
+        { label: "Data re-entry", value: "Eliminated" },
+      ],
+    },
+  },
+  {
+    num: "08",
+    slug: "property-portal",
+    title: "PropEstate",
+    shortTag: "PHP · MySQL · Capstone",
+    category: "Property Listing & Management Portal",
+    year: "2025",
+    tagline: "Search, filter, and manage residential & commercial properties.",
+    summary:
+      "Full-stack real estate web application built during BCA at SMIT Bhuj using core PHP and MySQL—featuring location/budget AJAX search, verified property listings, and an admin inquiry management dashboard.",
+    liveUrl: "",
+    liveLabel: "PHP / MySQL",
+    layout: "perspective-grid",
+    theme: {
+      bg: "#F7F3EB",
+      text: "#1C1917",
+      muted: "#57534E",
+      accent: "#EA580C",
+      accentText: "#FFFFFF",
+      border: "rgba(28, 25, 23, 0.14)",
+      surface: "#FFFFFF",
+    },
+    media: {
+      desktop: "/projects/property-portal/desktop.jpg",
+    },
+    highlights: [
+      "Relational MySQL schema with indexed queries",
+      "Dynamic AJAX location, type & budget filtering",
+      "Role-based admin CRUD & buyer inquiry queue",
+      "Responsive HTML5, CSS3, JavaScript & jQuery UI",
+    ],
+    pills: ["PHP + MySQL", "jQuery + AJAX", "Admin Inquiry Queue"],
+    caseStudy: {
+      problem:
+        "Local property listings in Bhuj and Mundra relied on scattered brochures and unsearchable spreadsheets with no live availability tracking.",
+      approach:
+        "Built a core PHP and MySQL web portal featuring normalized property/inquiry tables, instant jQuery + AJAX filter queries, and a responsive admin dashboard.",
+      outcome:
+        "Delivered a fast, end-to-end BCA capstone demonstrating relational SQL modeling, server-side validation, and clean front-end usability.",
+      stack: [
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "jQuery",
+        "AJAX",
+        "REST APIs",
+      ],
+      metrics: [
+        { label: "Database", value: "MySQL" },
+        { label: "Search mode", value: "AJAX" },
+        { label: "Academic", value: "BCA Capstone" },
+      ],
+    },
+  },
 ];

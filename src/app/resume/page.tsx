@@ -147,7 +147,12 @@ export default function ResumePage() {
               >
                 <div className="flex items-baseline justify-between gap-2">
                   <h3 className="text-[13.5px] font-semibold print:text-[12.5px]">
-                    {p.title}
+                    <Link
+                      href={`/work/${p.slug}`}
+                      className="underline decoration-black/20 underline-offset-2 hover:decoration-[#ff4a1c]"
+                    >
+                      {p.title}
+                    </Link>
                   </h3>
                   <span className="mono shrink-0 text-[9.5px] text-black/50">
                     {p.tag}

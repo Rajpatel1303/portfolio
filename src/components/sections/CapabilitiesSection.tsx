@@ -85,7 +85,7 @@ export function CapabilitiesSection() {
           aria-label={`Products demonstrating ${activeCap.title}`}
           className="lg:col-span-6"
         >
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
             {projects.map((project) => {
               const matched = activeCap.projectSlugs.includes(project.slug);
               const isAppIcon = Boolean(project.media?.icon && !project.media?.desktop);

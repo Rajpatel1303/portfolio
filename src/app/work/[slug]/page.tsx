@@ -150,19 +150,21 @@ async function CaseStudyContent({
               ))}
             </div>
 
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
-              style={{
-                backgroundColor: theme.accent,
-                color: theme.accentText,
-              }}
-            >
-              Visit {project.liveLabel}
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
+                style={{
+                  backgroundColor: theme.accent,
+                  color: theme.accentText,
+                }}
+              >
+                Visit {project.liveLabel}
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+            )}
           </div>
         </div>
       </section>

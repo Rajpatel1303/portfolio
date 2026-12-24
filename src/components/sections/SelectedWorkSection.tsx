@@ -180,16 +180,18 @@ export function SelectedWorkSection({ projects }: { projects: ProjectItem[] }) {
                           View case study
                           <ArrowUpRight className="h-4 w-4" />
                         </Link>
-                        <a
-                          href={project.liveUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="inline-flex items-center gap-2 rounded-full border px-5 py-3 text-sm font-medium transition-colors hover:bg-white/5"
-                          style={{ borderColor: theme.border }}
-                        >
-                          {project.liveLabel}
-                          <ArrowUpRight className="h-4 w-4" />
-                        </a>
+                        {project.liveUrl && (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 rounded-full border px-5 py-3 text-sm font-medium transition-colors hover:bg-white/5"
+                            style={{ borderColor: theme.border }}
+                          >
+                            {project.liveLabel}
+                            <ArrowUpRight className="h-4 w-4" />
+                          </a>
+                        )}
                       </div>
                     </div>
 
